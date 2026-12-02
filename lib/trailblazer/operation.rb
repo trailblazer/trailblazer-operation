@@ -62,6 +62,9 @@ module Trailblazer
 end
 
 require "trailblazer/operation/result"
+require "trailblazer/operation/signal"
+
+Trailblazer::Operation.extend(Trailblazer::Operation::Signal)
 
 =begin
 Trailblazer::Operation.instance_variable_get(:@state).update!(:fields) do |fields|

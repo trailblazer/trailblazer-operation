@@ -1,10 +1,10 @@
 module Trailblazer
   class Operation
-    module Railway
-      def self.fail!     ; Activity::Left  end
-      def self.pass!     ; Activity::Right end
-      def self.fail_fast!; Activity::FastTrack::FailFast end
-      def self.pass_fast!; Activity::FastTrack::PassFast end
+    module Signal
+      def fail!     ; Activity::Left  end
+      def pass!     ; Activity::Right end
+      def fail_fast!; Activity::FastTrack::Signal::FailFast end
+      def pass_fast!; Activity::FastTrack::Signal::PassFast end
     end # Railway
   end
 end
