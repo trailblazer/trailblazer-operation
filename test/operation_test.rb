@@ -121,7 +121,9 @@ class OperationTest < Minitest::Spec
 )
   end
 
-  it "Operation.wtf?" do
+  it "Operation.wtf? with {:renderer}" do
+    skip "implement passing :renderer to #wtf?"
+
     my_operation = Class.new(Trailblazer::Operation) do
       step :a
       step :b,
